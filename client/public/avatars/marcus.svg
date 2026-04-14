@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Аватар Marcus Reed</title>
+  <desc id="desc">Бірюзовий аватар з ініціалами MR.</desc>
+  <rect width="120" height="120" rx="26" fill="#D7EBED" />
+  <circle cx="60" cy="46" r="22" fill="#255F66" />
+  <path d="M25 105c6-19 20-28 35-28s29 9 35 28" fill="#255F66" />
+  <text x="60" y="68" text-anchor="middle" font-size="24" font-family="Georgia, serif" fill="#f5fffe">MR</text>
+</svg>

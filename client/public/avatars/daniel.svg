@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Аватар Daniel Kim</title>
+  <desc id="desc">Золотий аватар з ініціалами DK.</desc>
+  <rect width="120" height="120" rx="26" fill="#F2E1B4" />
+  <circle cx="60" cy="46" r="22" fill="#9C6A17" />
+  <path d="M25 105c6-19 20-28 35-28s29 9 35 28" fill="#9C6A17" />
+  <text x="60" y="68" text-anchor="middle" font-size="24" font-family="Georgia, serif" fill="#fffaf0">DK</text>
+</svg>
